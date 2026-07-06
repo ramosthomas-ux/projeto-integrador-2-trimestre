@@ -1,0 +1,231 @@
+/* Configurações Gerais e Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Estilização do Cabeçalho */
+.header-container {
+    background-color: #1e293b; /* Azul escuro profissional */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Área do Título / Logo */
+.logo-area h1 {
+    color: #38bdf8; /* Azul claro / Turquesa */
+    font-size: 24pt;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo-area .subtitle {
+    color: #94a3b8;
+    font-size: 10pt;
+    margin-top: 2px;
+}
+
+/* Menu de Navegação e Botões */
+.nav-menu {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 24px;
+    font-size: 11pt;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+/* Cores específicas para cada botão de matéria */
+.btn-prog {
+    background-color: #0284c7;
+    color: #ffffff;
+}
+
+.btn-prog:hover {
+    background-color: #0369a1;
+    transform: translateY(-2px);
+}
+
+.btn-robo {
+    background-color: #ea580c;
+    color: #ffffff;
+}
+
+.btn-robo:hover {
+    background-color: #c2410c;
+    transform: translateY(-2px);
+}
+
+.btn-fisica {
+    background-color: #16a34a;
+    color: #ffffff;
+}
+
+.btn-fisica:hover {
+    background-color: #15803d;
+    transform: translateY(-2px);
+}
+
+/* Área de Conteúdo de Exemplo */
+.content-preview {
+    max-width: 1200px;
+    margin: 60px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.content-preview p {
+    font-size: 14pt;
+    color: #64748b;
+}
+
+/* Responsividade para telas menores (Celulares) */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .nav-menu {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .nav-btn {
+        width: 100%;
+    }
+}
+/* Estilização da Seção de Robótica */
+.secao-robotica {
+    background-color: #ffffff;
+    padding: 60px 20px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.container-experimento {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+/* Coluna de Texto */
+.conteudo-texto {
+    flex: 1;
+}
+
+.tag-materia {
+    display: inline-block;
+    background-color: #ffedd5;
+    color: #ea580c; /* Laranja da robótica */
+    padding: 6px 12px;
+    font-size: 9pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.conteudo-texto h2 {
+    color: #1e293b;
+    font-size: 24pt;
+    margin-bottom: 20px;
+}
+
+.conteudo-texto p {
+    color: #475569;
+    font-size: 11pt;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.conteudo-texto h3 {
+    color: #1e293b;
+    font-size: 14pt;
+    margin: 25px 0 15px 0;
+}
+
+/* Lista de Componentes */
+.lista-componentes {
+    list-style: none;
+}
+
+.lista-componentes li {
+    color: #475569;
+    font-size: 11pt;
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+}
+
+/* Ícone customizado na lista */
+.lista-componentes li::before {
+    content: "⚡";
+    position: absolute;
+    left: 0;
+    color: #ea580c;
+}
+
+/* Coluna da Mídia */
+.conteudo-midia {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.quadro-midia {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    max-width: 100%;
+}
+
+.quadro-midia img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.legenda-midia {
+    display: block;
+    font-size: 9.5pt;
+    color: #64748b;
+    text-align: center;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Responsividade para Celulares */
+@media (max-width: 968px) {
+    .container-experimento {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .conteudo-texto, .conteudo-midia {
+        width: 100%;
+    }
+}
